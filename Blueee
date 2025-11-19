@@ -1,0 +1,351 @@
+#header {
+  background-image: url("https://64.media.tumblr.com/dab081587f6492d9bb7e91bd358f3ce3/9b90f03673b94951-33/s2048x3072/d7256ff362f46a4c9310ba3f42563d1eafc7cd17.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  background-color: #0d1a42;
+}
+
+#header .heading {
+  visibility: hidden;
+  height: 15em;
+}
+
+#header .primary {
+  background: #071029;
+}
+
+#header .heading a {
+  color: #ffffff;
+}
+
+.event .userstuff {
+  background: #030814;
+  border: 1px solid #ffffff;
+}
+
+#outer.wrapper {
+  background: #071029;
+  color: #7f87a1;
+}
+
+#main a {
+  color: #646d9c;
+}
+
+#greeting a.dropdown-toggle,
+#header .actions a {
+  color: #7f87a1 !important;
+}
+
+#greeting .menu,
+#header .dropdown .menu,
+#header .dropdown:hover a {
+  background: #071029;
+}
+
+span.submit.actions input.button {
+  display: none;
+}
+
+#greeting .icon #header #search .text,
+.search [role="tooltip"] {
+  background: #071029;
+  color: #7f87a1 !important;
+  border: 1px solid #010105;
+}
+
+#greeting .icon {
+  visibility: hidden;
+}
+
+form.search input[type=text],
+form.search input[type=submit],
+.autocomplete div.dropdown ul {
+  background: #071029 !important;
+  border: none;
+  color: #7f87a1;
+  display: block;
+}
+
+#header #search .text {
+  width: 7em;
+}
+
+.notice,
+.comment_notice,
+.kudos_notice,
+ul.notes,
+.caution,
+.error,
+.comment_error,
+.kudos_error,
+.alert.flash {
+  background: #7f87a1;
+  color: #071029;
+  border: none;
+}
+
+.notice a,
+.comment_notice a,
+.kudos_notice a,
+ul.notes a,
+.caution a,
+.error a,
+.comment_error a,
+.kudos_error a,
+.alert.flash a {
+  color: #404b69;
+  font-weight: bold;
+}
+
+.splash .module h3 {
+  color: #7f87a1;
+  border-bottom: 2px solid #5c647d;
+}
+
+.splash .favorite li:nth-of-type(2n+1) a {
+  color: #7f87a1;
+  font-weight: bold;
+  font-variant: small-caps;
+  background: #a7b0c7;
+}
+
+.splash .favorite li:nth-of-type(2n+2) a {
+  color: #71609c;
+  font-variant: small-caps;
+  font-size: 110%;
+}
+
+.splash .favorite li:nth-of-type(2n+1) a:hover,
+.splash .favorite li:nth-of-type(2n+2) a:hover {
+  color: #7f87a1;
+  font-weight: bold;
+  font-variant: small-caps;
+  background: #040b1c;
+}
+
+#footer {
+  background: #071029;
+  color: #7f87a1;
+  border-top: 3px solid #020712;
+}
+
+#footer a,
+#footer .heading {
+  color: #7f87a1;
+}
+
+.actions a,
+.actions a:focus,
+.actions input:focus,
+.action:focus,
+.actions li input,
+.actions li input[type="submit"],
+input[type="submit"],
+.actions li label,
+ul.navigation.actions li a,
+.action:link,
+.actions a:link {
+  background: #030814;
+  border: 1px solid #020712;
+  color: #030814;
+  border-radius: 5px;
+}
+
+.current,
+#dashboard .current {
+  background: #7f87a1 !important;
+  color: #071029 !important;
+  border-radius: 5px;
+}
+
+#dashboard.own {
+  border-top: 5px solid #6c7ca3;
+  border-bottom: 5px solid #6c7ca3;
+}
+
+#dashboard a:hover {
+  background: #ffffff;
+  color: #000 !important;
+}
+
+#dashboard a {
+  color: #ffffff;
+}
+
+dl.meta {
+  border: 1px solid #5a627d;
+}
+
+.listbox .index {
+  background: #111d40;
+}
+
+.listbox,
+fieldset fieldset.listbox {
+  background: #7f87a1;
+}
+
+form dl,
+fieldset,
+fieldset fieldset,
+fieldset fieldset fieldset,
+fieldset fieldset dl dl,
+dd.hideme,
+form blockquote.userstuff,
+input,
+select,
+select:focus,
+textarea,
+span.symbol.question,
+.own {
+  background: #071029 !important;
+  color: #7f87a1 !important;
+  border: 1px solid #030814;
+}
+
+.autocomplete li.added,
+.post .meta dd ul li.added,
+label,
+label.required {
+  color: #7f87a1;
+}
+
+span.delete {
+  background: #7f87a1;
+}
+
+span.delete a {
+  color: #071029 !important;
+  font-weight: bold;
+}
+
+.ui-sortable li,
+.dynamic form,
+div.dynamic {
+  background: #071029;
+  border: 1px solid #030814;
+}
+
+.dropdown {
+  background: #071029;
+}
+
+form.verbose legend,
+.verbose form legend {
+  background: #7f87a1;
+  color: #071029;
+}
+
+li.blurb {
+  border: 1px solid #030814;
+}
+
+.draft {
+  background: #071029;
+  color: #7f87a1;
+  border: 2px dashed #030814;
+}
+
+.draft .wrapper {
+  background: #071029;
+  border: 1px solid #030814;
+}
+
+#header h2 {
+  background: #7f87a1 !important;
+  color: #071029;
+}
+
+#stat_chart svg {
+  filter: invert(90%) sepia(150%) brightness(60%) hue-rotate(60deg) saturate(120%);
+}
+
+.reading h4.viewed,
+dl.index dd,
+table,
+th,
+dt.child {
+  background: #071029;
+}
+
+#modal,
+span.replied {
+  background: #071029;
+  color: #7f87a1;
+  border: 2px solid #7f87a1;
+}
+
+h4.heading.byline {
+  background: #7f87a1;
+  color: #071029;
+}
+
+li.comment {
+  border: 1px solid #030814;
+}
+
+.comment div.icon {
+  border-bottom: 5px solid #030814;
+}
+
+.thread .even {
+  background: #030814;
+}
+
+.unread {
+  background: #071029;
+  border: 5px dashed #030814 !important;
+}
+
+span.unread {
+  background: #7f87a1;
+  color: #071029;
+}
+
+.warnings .tag,
+.work .warning a.tag,
+dd.warning.tags a {
+  border: 1px solid #040a1c;
+  color: #465070;
+  border-radius: 5px;
+  background: #040a1c;
+  padding-left: 2px;
+  padding-right: 2px;
+}
+
+.relationships .tag,
+.work .relationships a.tag,
+dd.relationship.tags a {
+  background: none;
+  color: #465070 !important;
+  font-weight: bold;
+}
+
+.filters .expander {
+  background: url("https://64.media.tumblr.com/3c89981f933f9f57157d6dcec6fd85a7/94c6737c6db9ad60-e5/s1280x1920/f7557e617a5439c506721bd326580a0cb4c1f8d8.png") left center no-repeat;
+  color: #7f87a1 !important;
+  font-weight: bold;
+}
+
+.filters .expanded .expander {
+  background: url("https://64.media.tumblr.com/dab095a2fd9387bc1e0c57747ba6b13f/94c6737c6db9ad60-ad/s1280x1920/c1a4e14e0565cdcac5d3e20bebac3ab440f2d607.png") left center no-repeat;
+}
+
+.blurb h4 a:visited {
+  color: #505f96 !important;
+}
+
+#main a:hover {
+  background: #8190b3;
+  color: #000;
+}
+
+.statistics .index li:nth-of-type(2n) {
+  background: #071029;
+}
+
+.javascript {
+  background: #071029;
+}
